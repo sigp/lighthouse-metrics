@@ -938,7 +938,7 @@
           "range": true,
           "refId": "C"
         },
-          {
+        {
           "datasource": {
             "type": "prometheus",
             "uid": "${DS_PROMETHEUS}"
